@@ -35,7 +35,7 @@
 - Press kit (EN/KO, PDF download): https://dallagames.com/#press
 
 ## Contact
-- Email: dalla.gamedev@gmail.com
+- Email: business@dallagames.com
 
 ## 한국어 요약
 - 달라게임즈(Dalla Games Inc.)는 2인 인디 게임 스튜디오입니다.
@@ -43,4 +43,4 @@
 - 채굴·건설·전투 등 모든 행동이 소음을 만들고, 소음이 감염체 무리를 부릅니다. 캐릭터를 직접 조작하며 기지를 짓고 지킵니다.
 - 언리얼 엔진 5로 개발 중이며, 에픽 메가그랜트에 선정되었습니다.
 - 지원 언어: 영어, 한국어 (추가 언어 지원 예정)
-- 문의: dalla.gamedev@gmail.com
+- 문의: business@dallagames.com

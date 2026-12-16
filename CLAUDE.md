@@ -98,7 +98,7 @@
 
 ### 5. 푸터
 - 소셜 아이콘 3개 (각각 아래 링크로 연결)
-  - 이메일 → dalla.gamedev@gmail.com
+  - 이메일 → business@dallagames.com
   - 유튜브 → https://www.youtube.com/watch?v=ZuPX2S99tBM
   - 스팀 → https://store.steampowered.com/app/4582730/THE_AEON_FALL/
 - 저작권 문구:
@@ -120,7 +120,7 @@
 - Steam 위시리스트: https://store.steampowered.com/app/4582730/THE_AEON_FALL/
 - 참고용 기존 사이트: https://dalla-game.github.io/aeonfall-showcase/
 - 유튜브: https://www.youtube.com/watch?v=ZuPX2S99tBM
-- 이메일: dalla.gamedev@gmail.com
+- 이메일: business@dallagames.com
 
 ## 작업 규칙
 - 작업 중에는 데스크톱과 모바일 화면을 모두 확인하면서 진행한다.
