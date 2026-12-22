@@ -291,6 +291,15 @@ label,
   outline: none;
 }
 
+/* 헤더 디스코드 버튼: 스팀 버튼과 같은 박스, 아이콘만 (정사각형).
+   헤더 오른쪽 간격(22px)보다 스팀 버튼에 붙여 한 묶음으로 보이게 한다. */
+.header-discord {
+  width: 40px;
+  padding: 0;
+  justify-content: center;
+  margin-right: -12px;
+}
+
 /* 메뉴 버튼 (≡ → X) */
 .nav-toggle {
   display: flex;
@@ -653,6 +662,16 @@ html.menu-open { overflow: hidden; }
   outline: none;
   animation: none;               /* 올려 둔 동안은 그린으로 고정 */
 }
+
+/* 히어로 디스코드 버튼: 스팀 버튼과 같은 높이의 정사각형, 아이콘만.
+   시선 유도 효과(깜박임·빛 스윕)는 스팀 버튼에만 두고 여기서는 끈다. */
+.hero-discord {
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  justify-content: center;
+  animation: none;
+}
+.hero-discord::after { display: none; }
 
 /* 시선 유도 ① 빛 스윕: 얇은 사선 빛이 버튼을 왼쪽 → 오른쪽으로 훑고 지나간다.
    4.8초마다 한 번 = Wishlist Now 빛 번짐(2.4초) 두 번에 한 번, 같은 박자. */
@@ -1300,6 +1319,7 @@ html.menu-open { overflow: hidden; }
   .brand-logo { height: 26px; }
   .header-steam { width: 38px; height: 38px; padding: 0; justify-content: center; }
   .header-steam-text { display: none; }
+  .header-discord { width: 38px; margin-right: -8px; }
   .header-right { gap: 16px; }
 
   /* 푸터 정보표: 좁은 화면에선 글자와 간격을 줄인다 */
