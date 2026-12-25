@@ -1333,6 +1333,17 @@ html.menu-open { overflow: hidden; }
   }
 }
 
+/* 헤더 디스코드 버튼은 태블릿·모바일에서 숨긴다 (가운데 로고와 겹침).
+   히어로와 ≡ 메뉴에 같은 버튼이 있다. */
+@media (max-width: 900px) {
+  .header-discord { display: none; }
+}
+
+/* 아주 작은 폰: 언어 버튼의 지구본 아이콘을 빼서 로고와 겹치지 않게 한다 */
+@media (max-width: 350px) {
+  .lang-toggle svg:first-child { display: none; }
+}
+
 /* =========================================================
    반응형 — 모바일 (768px 이하)
    ========================================================= */
@@ -1343,7 +1354,6 @@ html.menu-open { overflow: hidden; }
   .brand-logo { height: 26px; }
   .header-steam { width: 38px; height: 38px; padding: 0; justify-content: center; }
   .header-steam-text { display: none; }
-  .header-discord { width: 38px; margin-right: -8px; }
   .header-right { gap: 16px; }
 
   /* 푸터 정보표: 좁은 화면에선 글자와 간격을 줄인다 */
