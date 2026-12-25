@@ -88,7 +88,7 @@
           "@type": "QuantitativeValue",
           "value": 2
         },
-        "description": "Two-person indie game studio developing AeonFall, a hardcore roguelike defense game for PC (Steam). Recipient of an Epic MegaGrant."
+        "description": "Two-person indie game studio developing AeonFall, a hardcore roguelike defense game for PC (Steam). Recipient of an Epic MegaGrant and ElevenLabs Grants."
       },
       {
         "@type": "Person",
@@ -176,7 +176,7 @@
           "The AeonFall",
           "The Aeon Fall"
         ],
-        "keywords": "roguelike defense, hardcore roguelike, base defense, survival defense, indie game, Steam, Unreal Engine 5, Epic MegaGrant, 로그라이크 디펜스, 하드코어 로그라이크, 디펜스 게임, 생존 게임, 인디 게임, 스팀 게임, 소음 시스템, 감염체",
+        "keywords": "roguelike defense, hardcore roguelike, base defense, survival defense, indie game, Steam, Unreal Engine 5, Epic MegaGrant, ElevenLabs Grants, 로그라이크 디펜스, 하드코어 로그라이크, 디펜스 게임, 생존 게임, 인디 게임, 스팀 게임, 소음 시스템, 감염체",
         "creator": [
           {
             "@id": "https://dallagames.com/#ceo"
@@ -284,35 +284,35 @@
 
   <!-- css/js 뒤의 ?v= 는 캐시 무효화용 버전. 파일을 고치면 이 숫자를 함께 올린다.
        (안 올리면 방문자 브라우저가 최대 10분간 옛 파일을 그대로 쓴다) -->
-  <link rel="stylesheet" href="style.css?v=47" />
+  <link rel="stylesheet" href="style.css?v=48" />
 
   <!-- 히어로 특수효과: 스캐너 스윕 리빌 (기존 코드와 분리된 추가 파일)
        JS는 head에서 동기 로드 — 첫 페인트 전에 스캔 커버를 씌워 깜빡임(FOUC)을 막는다. -->
-  <link rel="stylesheet" href="hero-fx.css?v=47" />
-  <script src="hero-fx.js?v=47"></script>
+  <link rel="stylesheet" href="hero-fx.css?v=48" />
+  <script src="hero-fx.js?v=48"></script>
   <!-- 히어로 배경 영상 레이어 -->
-  <link rel="stylesheet" href="hero-bg-swap.css?v=47" />
+  <link rel="stylesheet" href="hero-bg-swap.css?v=48" />
 
   <!-- 마우스 커서 잔상(트레일) 스타일 — 스크립트는 body 끝에서 로드 -->
-  <link rel="stylesheet" href="cursor-trail.css?v=47" />
+  <link rel="stylesheet" href="cursor-trail.css?v=48" />
 
   <!-- 다국어(로컬라이제이션) 국기 버튼 스타일 — 스크립트는 body 끝에서 로드 -->
-  <link rel="stylesheet" href="i18n.css?v=47" />
+  <link rel="stylesheet" href="i18n.css?v=48" />
 
   <!-- 추가 섹션(FAQ) 스타일 -->
-  <link rel="stylesheet" href="enhancements.css?v=47" />
+  <link rel="stylesheet" href="enhancements.css?v=48" />
   <!-- 섹션 배경: 인게임 팝업 홀로그램 (빼려면 이 줄만 지운다) -->
-  <link rel="stylesheet" href="sections-bg.css?v=47" />
+  <link rel="stylesheet" href="sections-bg.css?v=48" />
   <!-- 섹션 높이 + 스크롤 스냅, PC 전용 (빼려면 이 줄만 지운다) -->
-  <link rel="stylesheet" href="sections-snap.css?v=47" />
+  <link rel="stylesheet" href="sections-snap.css?v=48" />
   <!-- 프레스킷 섹션 -->
-  <link rel="stylesheet" href="presskit.css?v=47" />
+  <link rel="stylesheet" href="presskit.css?v=48" />
 
   <!-- 방문자 분석(GA4) + 스팀 위시리스트 클릭 추적.
        head 에 두는 이유: 아주 짧게 머물다 나가는 방문도 집계되게 하기 위함.
        내부에서 gtag 를 async 로 불러오므로 렌더링은 막지 않는다.
        측정 ID 를 넣기 전까지는 아무 것도 하지 않는다 → analytics.js 상단 참고. -->
-  <script src="analytics.js?v=47"></script>
+  <script src="analytics.js?v=48"></script>
 </head>
 <body>
 
@@ -500,13 +500,21 @@
       </div>
 
       <!-- Epic MegaGrant 배지 + 제목 + 문구 (반투명 박스) -->
+      <!-- 그랜트 박스: 위 줄 Epic MegaGrant, 아래 줄 ElevenLabs Grants (가는 선으로 구분) -->
       <div class="epic-megagrant">
-        <img src="images/epic-badge.webp" alt="Epic MegaGrants Recipient" class="epic-badge" />
-        <div class="epic-info">
-          <h3 class="epic-title font-medium accent" data-i18n="epic.title">Epic MegaGrant Recipient</h3>
-          <p class="epic-text" data-i18n="epic.text">
-            Epic Games&rsquo; support is helping us accelerate development of AeonFall.
-          </p>
+        <div class="grant-row">
+          <img src="images/epic-badge.webp" alt="Epic MegaGrants Recipient" class="epic-badge" />
+          <div class="epic-info">
+            <h3 class="epic-title font-medium accent" data-i18n="epic.title">Epic MegaGrant Recipient</h3>
+            <p class="epic-text" data-i18n="epic.text">
+              Epic Games&rsquo; support is helping us accelerate development of AeonFall.
+            </p>
+          </div>
+        </div>
+        <!-- ElevenLabs Grants: 흰색 워드마크 로고 + 한 줄 문구 -->
+        <div class="grant-row grant-eleven">
+          <img src="images/elevenlabs-grants.webp?v=1" alt="ElevenLabs Grants" class="eleven-logo" />
+          <p class="epic-text" data-i18n="eleven.text">Selected for the ElevenLabs Grants program.</p>
         </div>
       </div>
 
@@ -534,7 +542,7 @@
           <span class="hb-line">Dalla Games is a two-person studio<br class="br-m" /> built around a single, uncompromising vision.</span>
           <span class="hb-line">AeonFall is a hardcore roguelike defense<br class="br-m" /> where growth and safety are never the same choice.</span>
           <span class="hb-line hb-desktop-only">Every action leaves noise behind, and noise draws the infected horde.</span>
-          <span class="hb-line hb-desktop-only">Built in Unreal Engine 5. Recipient of the Epic MegaGrant.</span>
+          <span class="hb-line hb-desktop-only">Built in Unreal Engine 5. Recipient of the Epic MegaGrant and ElevenLabs Grants.</span>
         </p>
         <p class="hero-copyright">
           AeonFall&trade; <span class="copy-symbol">&copy;</span> 2026 DALLA GAMES INC. ALL RIGHTS RESERVED.
@@ -865,17 +873,17 @@
     </p>
   </footer>
 
-  <script src="script.js?v=47"></script>
+  <script src="script.js?v=48"></script>
   <!-- 합성 사운드 효과 (타이핑/CRT/스팀 버튼) — 기존 코드와 분리된 추가 파일 -->
-  <script src="sfx.js?v=47"></script>
+  <script src="sfx.js?v=48"></script>
   <!-- 마우스 커서 잔상(트레일) — 기존 코드와 분리된 추가 파일 -->
-  <script src="cursor-trail.js?v=47"></script>
+  <script src="cursor-trail.js?v=48"></script>
   <!-- 다국어(로컬라이제이션) — 국기 클릭 시 지정 영역 언어 전환 -->
-  <script src="i18n.js?v=47"></script>
+  <script src="i18n.js?v=48"></script>
   <!-- 프레스킷: 언어 전환 (i18n.js 뒤에 와야 현재 언어를 읽을 수 있다) -->
-  <script src="presskit.js?v=47"></script>
+  <script src="presskit.js?v=48"></script>
 
   <!-- 히어로 배경 영상: 데스크톱에서만 내려받아 재생 -->
-  <script src="hero-video.js?v=47"></script>
+  <script src="hero-video.js?v=48"></script>
 </body>
 </html>

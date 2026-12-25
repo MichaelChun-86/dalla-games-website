@@ -725,6 +725,27 @@ html.menu-open { overflow: hidden; }
   flex-shrink: 0;
 }
 .epic-info { min-width: 0; }
+
+/* 박스 안을 두 줄(그랜트 2개)로 쌓는다. 각 줄은 기존처럼 가로 배치 */
+.epic-megagrant { flex-direction: column; align-items: stretch; }
+.grant-row {
+  display: flex;
+  align-items: center;
+  gap: inherit;
+}
+/* ElevenLabs 줄: 위에 가는 구분선, 로고 아래 문구 */
+.grant-eleven {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.eleven-logo {
+  display: block;
+  width: min(210px, 100%);
+  height: auto;
+}
 .epic-title {
   font-size: clamp(15px, 1.25vw, 18px);
   letter-spacing: 0.5px;

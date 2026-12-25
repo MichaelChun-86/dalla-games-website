@@ -53,6 +53,13 @@
       ja: "Epic Games のサポートにより、AeonFall の開発を加速しています。"
     },
 
+    "eleven.text": {
+      ko: "일레븐랩스 그랜트(ElevenLabs Grants)에 선정되었습니다.",
+      en: "Selected for the ElevenLabs Grants program.",
+      zh: "入选 ElevenLabs Grants 资助计划。",
+      ja: "ElevenLabs Grants に採択されました。"
+    },
+
     /* ---- 히어로 트레일러 아래 캡션 제목 (앞의 "TRAILER" 라벨은 항상 영어) ---- */
     "video.title": {
       ko: "공식 게임플레이 트레일러",

@@ -11,7 +11,7 @@
 - Players: single-player
 - Languages: English and Korean; more languages are planned
 - Engine: Unreal Engine 5
-- Funding: recipient of an Epic MegaGrant
+- Funding: recipient of an Epic MegaGrant and ElevenLabs Grants
 - Steam page: https://store.steampowered.com/app/4582730/THE_AEON_FALL/
 
 ## How it plays
@@ -42,6 +42,6 @@
 - 달라게임즈(Dalla Games Inc.)는 2인 인디 게임 스튜디오입니다.
 - 첫 작품 이온폴(AeonFall)은 하드코어 로그라이크 디펜스 게임으로, 2027년 하반기 Steam 앞서 해보기 출시를 목표로 합니다.
 - 채굴·건설·전투 등 모든 행동이 소음을 만들고, 소음이 감염체 무리를 부릅니다. 캐릭터를 직접 조작하며 기지를 짓고 지킵니다.
-- 언리얼 엔진 5로 개발 중이며, 에픽 메가그랜트에 선정되었습니다.
+- 언리얼 엔진 5로 개발 중이며, 에픽 메가그랜트와 일레븐랩스 그랜트(ElevenLabs Grants)에 선정되었습니다.
 - 지원 언어: 영어, 한국어 (추가 언어 지원 예정)
 - 문의: business@dallagames.com
